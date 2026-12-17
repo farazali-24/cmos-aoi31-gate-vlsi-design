@@ -1,0 +1,28 @@
+# LTspice simulation output
+*.raw
+*.log
+*.op.raw
+*.net
+
+# Electric generated files
+*.spi
+*.jelib~
+*.bak
+
+# SPICE model files (download separately, see README)
+cmosedu_models.txt
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
