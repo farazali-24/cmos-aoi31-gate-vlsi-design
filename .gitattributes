@@ -1,0 +1,2 @@
+# SPICE netlists share the .sp extension with SourcePawn; exclude them from language stats
+*.sp linguist-detectable=false
